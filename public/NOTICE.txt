@@ -1,0 +1,9 @@
+海枫高中英语 · 2025 课标词汇，高中应试强化版
+Derived from Word Atlas (https://github.com/designfuchen/word-atlas).
+Code and UI: MIT. See LICENSE.txt. Fraunces: SIL OFL 1.1, see FONT-LICENSE.txt.
+Original dataset, illustrations and recordings: Word Atlas contributors — CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Changes: selected headwords, school levels, added bilingual entries, mnemonic symbols, exam practice, new UI and local progress namespace. No endorsement is implied.
+The source list is the supplied 2025 Chinese senior high school curriculum vocabulary appendix, print pages 73–129. Supplemental material and self-authored exercises are separate from the curriculum. The original PDF is not bundled in this static build.
+Artwork: Vincent van Gogh, The Starry Night (1889). See brand/starry-night.source.md.
+The supplied school logo and other third-party assets remain with their respective owners.
