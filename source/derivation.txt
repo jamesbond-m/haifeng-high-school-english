@@ -1,0 +1,40 @@
+achieve|achievement|achieve|achievable|Finishing the race was a remarkable ___ for him.|跑完全程对他来说是一项了不起的成就。|a remarkable 后需要单数名词，achievement 指成就。
+agree|agreement|agree|agreed|After a long discussion, the two sides reached an ___.|双方经过长时间讨论达成了协议。|reach an agreement 表示达成协议。冠词 an 后用名词。
+attract|attractive|attract|attractively|The bright colours make the poster more ___ to children.|鲜艳的色彩让这张海报对孩子们更有吸引力。|make 后用形容词作宾语补足语，说明海报具有怎样的特点。
+benefit|beneficial|benefit|beneficially|A short walk after lunch can be ___ to your health.|午饭后散一会儿步对健康有益。|be beneficial to 表示对……有益，be 后用形容词。
+communicate|communication|communicate|communicative|Clear ___ between team members helps prevent mistakes.|团队成员之间清晰的沟通有助于避免失误。|形容词 clear 修饰作主语的名词，communication 表示沟通。
+compete|competition|compete|competitive|Our class won the English speech ___ last Friday.|上周五我们班赢得了英语演讲比赛。|speech competition 表示演讲比赛，整个名词短语作 won 的宾语。
+conclude|conclusion|conclude|conclusive|We cannot draw a ___ from just one experiment.|我们不能只凭一次实验就下结论。|draw a conclusion 表示得出结论。冠词 a 提示这里需要名词。
+create|creativity|create|creative|The art teacher encouraged us to use our ___.|美术老师鼓励我们发挥创造力。|形容词性物主代词 our 后需要名词，creativity 指创造力。
+danger|dangerous|danger|dangerously|It is ___ to cross the river after heavy rain.|大雨过后过河很危险。|在 It is … to do 结构中用形容词评价后面的行为。
+decide|decision|decide|decisive|You have enough time to make a careful ___.|你有足够的时间慎重地作出决定。|make a decision 是固定搭配，careful 修饰名词 decision。
+differ|different|differ|difference|My answer is quite ___ from yours.|我的答案和你的很不一样。|be different from 表示与……不同。quite 在这里修饰形容词。
+effect|effectively|effective|effect|This guide explains how to use your time more ___.|这份指南说明了怎样更有效地利用时间。|这里修饰动作 use，需要副词 effectively。
+environment|environmentally|environmental|environment|We chose a more ___ friendly way to travel.|我们选择了一种更环保的出行方式。|friendly 是形容词，用副词 environmentally 修饰，表示对环境友好。
+explain|explanation|explain|explained|Could you give a simple ___ of this rule?|你能简单解释一下这条规则吗？|a simple 后接单数名词。explain 变成名词时拼作 explanation。
+express|expression|express|expressive|The ___ on her face told me she was worried.|她脸上的表情告诉我她很担心。|空格处作主语，名词 expression 在这里指表情。
+final|finally|final|finals|After three attempts, the engine ___ started.|试了三次后，发动机终于启动了。|修饰 started 用副词 finally，表示终于。
+health|healthy|health|healthily|A balanced diet helps us stay ___.|均衡饮食帮助我们保持健康。|stay 在这里是系动词，后接形容词 healthy 作表语。
+impress|impression|impress|impressive|The village made a deep ___ on the visitors.|这个村庄给游客留下了深刻的印象。|make a deep impression on sb 表示给某人留下深刻印象。
+improve|improvement|improve|improved|There has been a clear ___ in her writing.|她的写作有了明显的进步。|a clear 修饰单数名词，improvement 表示提高或进步。
+independent|independently|independent|independence|By June, each student could work ___ in the lab.|到六月，每名学生都能在实验室独立操作了。|描述如何工作，用副词 independently 修饰 work。
+invite|invitation|invite|inviting|She thanked us for the written ___ to the ceremony.|她感谢我们发出参加典礼的书面邀请。|written 在此修饰名词，invitation to 指参加某活动的邀请。
+luck|luckily|lucky|luck|We missed the bus, but ___ another one came soon.|我们错过了公交车，幸好下一辆很快就来了。|空格处修饰整个分句，用副词 luckily 表示幸好。去 y 改 i 再加 ly。
+nature|natural|nature|naturally|The room is full of ___ light in the morning.|早晨房间里满是自然光。|light 在此是名词，用形容词 natural 修饰。
+necessary|unnecessary|necessary|necessarily|Everything is ready, so another meeting is ___.|一切都已就绪，因此没必要再开一次会。|is 后用形容词。前文说明已经准备好，故加否定前缀 un-。
+organise|organisation|organise|organised|She works for an international aid ___.|她为一家国际援助机构工作。|an international aid 后需要中心名词，organisation 指机构或组织。
+patient|patience|patient|patiently|Teaching young children takes a lot of ___.|教小孩子需要极大的耐心。|a lot of 后需要名词，patience 在此表示耐心，是不可数名词。
+perform|performance|perform|performing|The violinist gave a wonderful ___ last night.|这位小提琴家昨晚带来了一场精彩的演出。|give a performance 表示表演。wonderful 修饰名词 performance。
+pollute|pollution|pollute|polluted|Air ___ has fallen since the factory closed.|自工厂关停以来，空气污染有所减轻。|air pollution 表示空气污染，整个名词短语作主语。
+possible|impossible|possible|possibly|Without any light, it was ___ to read the tiny print.|一点光线都没有，根本看不清这些小字。|由 Without any light 可知需要否定意义，possible 加前缀 im-。
+protect|protection|protect|protective|These gloves offer excellent ___ against the cold.|这副手套的防寒效果很好。|offer protection against 表示提供抵御某种伤害的保护，excellent 修饰名词。
+recent|recently|recent|recency|The museum has ___ opened a new reading room.|博物馆最近新开了一间阅览室。|空格在助动词和过去分词之间，用副词 recently 表示最近。
+regular|regularly|regular|regularity|She practises the piano ___ after dinner.|她经常在晚饭后练钢琴。|修饰动词 practises，说明练习的频率，用副词 regularly。
+science|scientific|science|scientifically|We need more ___ evidence to support that idea.|我们需要更多的科学证据来支持这一想法。|修饰名词 evidence，用形容词 scientific。注意词尾的拼写变化。
+simple|simply|simple|simplicity|Could you explain the idea more ___ so a child can understand it?|你能把这个想法解释得再简单一些，让孩子也能听懂吗？|修饰 explain 用副词。simple 去掉词尾的 e 后加 y，变为 simply。
+solve|solution|solve|solved|The team found a practical ___ to the problem.|团队为这个问题找到了可行的解决办法。|a solution to the problem 表示问题的解决办法，practical 修饰名词。
+success|successful|success|successfully|Thanks to your help, the event was very ___.|多亏你的帮助，活动很成功。|was 后用形容词作表语，very 修饰 successful。注意词尾只有一个 l。
+suggest|suggestions|suggestion|suggest|Our teacher gave us three useful ___ for the trip.|老师为这次旅行给了我们三条实用建议。|three 后接可数名词复数。suggestion 可数，advice 不可数。
+true|truth|true|truly|It took years to discover the ___ about the accident.|人们花了多年才查明事故的真相。|the 后需要名词作 discover 的宾语。truth 表示真相。
+usual|unusual|usual|usually|It is ___ for it to snow here in July. It has happened only once in a century.|这里七月下雪很不寻常，一百年来只出现过一次。|后句的 only once in a century 提示罕见。usual 加否定前缀 un-。
+wide|widely|wide|width|The book is ___ read by teenagers across the country.|全国各地的青少年都广泛阅读这本书。|widely 表示广泛地，修饰 read。wide 作副词时常指空间上的幅度，如 open wide。

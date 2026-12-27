@@ -1,0 +1,12 @@
+{
+  "npm ci --offline --ignore-scripts --no-audit --no-fund": "pass",
+  "python3 tools/extract.py": "pass",
+  "python3 tools/audit_pdf.py": "pass",
+  "python3 tools/build.py": "pass",
+  "npm test": "pass",
+  "npm run build": "pass",
+  "python3 tools/check.py": "pass",
+  "identicalFiles": 18072,
+  "sourceArchive": "26ef5d27c4071d86eb216a67ba43ed4886c6c9994b962852a1452cf0ddc86af6",
+  "staticArchive": "980031de77b5d6a0e674ad3271d1ee63cf2fefba1da6e5ae5e818a7e978f57bc"
+}

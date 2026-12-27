@@ -1,0 +1,74 @@
+
+> haifeng-hs@1.0.0 test
+> node --import tsx --test src/**/*.test.ts
+
+✔ 66 rounds cover every vocabulary headword, with 22 entries in the final round (15.552625ms)
+✔ the second ten rounds add 1000 headwords beyond their own frozen start (2.021833ms)
+✔ rounds 22–30 add exactly 900 headwords beyond their own frozen start (2.576375ms)
+✔ new root lessons preserve word-specific affix functions and real word families (0.169958ms)
+✔ rounds 31–40 add exactly 1000 distinct headwords beyond 3776 (2.907958ms)
+✔ basic word families and borrowed forms avoid invented affixes (0.185333ms)
+✔ rounds 41–50 add exactly 1000 new headwords beyond 4776 (4.340375ms)
+✔ new lessons distinguish borrowed structures, comparison endings and compounds (0.165958ms)
+✔ lexical exceptions retain category, borrowing direction, and specific meanings (0.12675ms)
+✔ rounds 51–53 publish 300 distinct headwords beyond the frozen 5776 (2.193208ms)
+✔ new everyday lessons preserve sense, irregular spelling and non-person endings (0.1325ms)
+✔ remaining seven rounds add exactly 700 real headwords beyond 6076 (2.30025ms)
+✔ later lessons keep shortened forms, senses, suffix roles and irregular verbs distinct (0.123792ms)
+✔ final six rounds add all 522 remaining words, with a 22-word final round (1.94825ms)
+✔ final lessons retain unusual plurals, non-agent nouns and spelling distinctions (0.103208ms)
+✔ authored memory scenes belong to real cards and their chunks rebuild the spelling (13.857667ms)
+✔ only requested lessons load, with base path and shared successful reads (19.4875ms)
+✔ failed reads can retry instead of leaving an error cached (0.318583ms)
+✔ published root lessons explain each part, semantic development, and related words (7.431917ms)
+✔ similar prefixes and suffixes retain word-specific meanings (0.245959ms)
+✔ base words are not forced into prefixes and spelling changes are explained (0.163417ms)
+✔ negative prefixes retain the correct scope and reverse actions are distinct (0.76725ms)
+✔ scientific names and modern derivatives preserve important distinctions (0.217334ms)
+✔ shortened words, sequence numbers, and participial directions stay explicit (0.143792ms)
+✔ internal candidate analyses have required fields; this does not count as published coverage (3.312291ms)
+✔ curated roots stay separate from a memory association and deceptive suffixes (0.332125ms)
+✔ phonics keeps spelling combinations aligned with the supplied reading (1.044209ms)
+✔ unmatched and missing pronunciations never produce invented blocks (0.095167ms)
+✔ reading chunks combine graphemes into blendable units (0.345833ms)
+✔ multiple readings stay separate and exceptional spelling has complete chunks (0.480292ms)
+✔ highlights the headword and common inflections (0.734125ms)
+✔ does not match inside longer unrelated words (0.0665ms)
+✔ gaps the sentence for cloze questions (0.067084ms)
+✔ normalizes typography from mobile keyboards (0.269583ms)
+✔ short words in the school list do not highlight unrelated words (0.088ms)
+✔ typing counts inserted characters and does not reward deletions (1.07725ms)
+✔ a corrected mistake remains in the cumulative accuracy denominator (0.149667ms)
+✔ replacement and middle insertion assess only new characters at their new positions (0.220958ms)
+✔ case and equivalent smart punctuation are accepted, punctuation is still required (0.349584ms)
+✔ IME commits or multi-character replacements are assessed as one insertion (0.244333ms)
+✔ WPM uses five characters per word and excludes discarded error characters (0.145167ms)
+✔ an untouched or subsecond round never reports infinite or misleading WPM (0.128ms)
+✔ normalized ligatures count as the same displayed characters (0.137958ms)
+✔ decomposed accents normalize before positions and accuracy are assessed (0.135208ms)
+✔ supplementary Unicode characters do not shift the following letter positions (0.254541ms)
+✔ source nonbreaking spaces match keyboard spaces but omitted punctuation does not (0.17075ms)
+✔ metrics never emit NaN, Infinity, negatives or accuracy above 100 (0.133417ms)
+(node:38711) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 每个课标范围只选本层级，学完不回退到全库 (2.390125ms)
+✔ 切换范围保留原词复习，同时限制新词 (2.406833ms)
+✔ 分组先认识后回忆，补充词不用图符猜词 (2.320708ms)
+✔ 拼写接受等价写法，并区分大小写改变含义的词 (20.79225ms)
+✔ 错题统计从新版备份恢复，数值异常时忽略 (0.675ms)
+✔ 词形语境题与词卡一致，释义与依据齐全 (20.008834ms)
+✔ a new card answered Good is scheduled soon, Again sooner (1.922167ms)
+✔ repeated successful reviews grow stability until mastered (0.93625ms)
+✔ a lapse resets progress and counts the lapse (1.211667ms)
+(node:38713) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ keeps valid progress and drops malformed records (0.753125ms)
+✔ rejects other versions and unknown settings (0.08675ms)
+ℹ tests 58
+ℹ suites 0
+ℹ pass 58
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 276.084458

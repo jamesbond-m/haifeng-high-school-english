@@ -1,0 +1,57 @@
+accept|receive|I got the offer but chose not to ___ it.|我收到了邀请，但没有接受。|accept 强调主动接受，receive 只说明收到了。
+access|assess|Only members have ___ to this library.|只有会员能使用这座图书馆。|have access to 表示有机会使用，assess 是评估。
+adapt|adopt|It took weeks to ___ to the new climate.|适应新气候花了几周。|adapt to 表示适应，adopt 表示采纳方法或收养。
+advice|advise|Can you give me some ___?|能给我些建议吗？|advice 是不可数名词，advise 是动词，常用 advise sb to do。
+affect|effect|Lack of sleep can ___ your memory.|睡眠不足会影响记忆力。|affect 常作动词，effect 表示影响时常作名词，用 have an effect on。
+allow|let|Our school will ___ us to use the lab.|学校将允许我们使用实验室。|allow sb to do 中有 to，let sb do 中没有 to。
+alone|lonely|She lives ___ but never feels lonely.|她独居但从不觉得孤独。|alone 表示独自一人，lonely 强调孤独的感受。
+yet|already|Have you finished the report ___?|你已经写完报告了吗？|yet 常在疑问句或否定句末，already 常在肯定句中。
+number|amount|A large ___ of people attended the talk.|许多人参加了讲座。|number of 接可数名词复数，amount of 接不可数名词。
+another|other|Could I have ___ cup of tea?|我可以再喝一杯茶吗？|another 直接修饰单数可数名词表示又一个，other 常接复数或不可数名词。
+arise|raise|New questions may ___ during the debate.|辩论中可能出现新问题。|arise 表示出现，后面不直接接宾语。raise a question 是提出问题。
+avoid|prevent|Try to ___ making the same mistake.|尽量避免犯同样的错误。|avoid doing 表示避免做某事，prevent sb from doing 表示阻止某人做某事。
+award|reward|The film won an international ___ for its music.|这部影片因配乐获得了国际奖项。|award 常指正式评选的奖项，reward 常指付出后的回报或酬金。
+besides|beside|___ Chinese, she speaks French and English.|除了中文，她还会法语和英语。|besides 表示除……之外还，beside 表示在旁边。
+borrow|lend|May I ___ your dictionary for a day?|我可以借用你的词典一天吗？|borrow sth from sb 是借入，lend sth to sb 是借出。
+breath|breathe|Take a deep ___ before you start.|开始前深吸一口气。|breath 是名词，breathe 是动词，注意结尾读音也不同。
+bring|take|Please ___ your notebook here when you come.|来的时候请把笔记本带到这里。|bring 表示带到说话者所在处，take 表示从这里带走。
+cause|reason|What was the ___ of the fire?|火灾的起因是什么？|the cause of 常指直接原因，the reason for 常解释理由。
+choice|choose|You have to make a ___ today.|你今天得作出选择。|choose 是动词，choice 是名词，常搭配 make a choice。
+classical|classic|She studies ___ music at college.|她在大学学习古典音乐。|classical music 指古典音乐，classic 常表示经典的、典型的。
+clothes|cloth|Please put your dirty ___ in the basket.|请把脏衣服放进篮子里。|clothes 是衣服的统称，cloth 指布料或抹布。
+spend|cost|How much time do you ___ reading every day?|你每天花多少时间读书？|人作主语用 spend time doing，事物作主语可用 cost sb money。
+habit|custom|Biting his nails is a nervous ___ of his.|紧张时咬指甲是他的习惯。|habit 指个人习惯，custom 常指群体的风俗。
+dessert|desert|We had fruit for ___.|我们吃了水果作甜点。|dessert 有两个 s，表示甜点。desert 作名词表示沙漠。
+invent|discover|Who was the first person to ___ the telephone?|谁最先发明了电话？|invent 指创造新事物，discover 指发现原本存在的事物。
+economic|economical|The report predicts steady ___ growth.|报告预测经济将稳步增长。|economic 表示经济方面的，economical 表示节省的。
+every day|everyday|We read English aloud ___.|我们每天朗读英语。|every day 作时间状语，everyday 是形容词，如 everyday life。
+except|besides|Everyone passed ___ Tom, who failed by one point.|除汤姆差一分没及格外，其他人都过了。|except 把对象排除在外，besides 把对象包括在内。
+excited|exciting|The fans were ___ about the result.|球迷们对结果感到兴奋。|excited 表示感到兴奋，exciting 表示令人兴奋。
+extended|expanded|The deadline was ___ by a week.|截止日期推迟了一周。|extend 可表示延长期限，expand 强调规模或体积扩大。
+expect|hope|We ___ him to arrive at eight.|我们预计他八点到。|expect sb to do 可直接接人，hope 通常接 to do 或 that 从句。
+fall|fail|Be careful not to ___ on the ice.|小心别在冰上摔倒。|fall 是落下、摔倒，fail 是失败、未能做到。
+further|farther|Please contact us for ___ information.|如需更多信息，请联系我们。|further 可表示进一步的，farther 主要用于实际距离。
+leave|forget|Do not ___ your bag on the train.|别把包落在列车上。|leave sth somewhere 强调把东西遗留在某地，forget to do 是忘记做某事。
+hardly|hard|It was so dark that I could ___ see.|天太暗，我几乎看不见。|hardly 表示几乎不，hard 作副词表示努力地或猛烈地。
+listen|hear|Please ___ to the recording twice.|请把录音听两遍。|listen to 表示主动听，hear 表示听到结果。
+home|house|We went straight ___ after school.|放学后我们直接回家了。|house 侧重建筑，home 侧重家的概念，go home 中不用 to。
+its|it's|The cat is washing ___ face.|猫正在洗脸。|its 表示它的，it's 是 it is 或 it has 的缩写。
+lay|lie|Please ___ the books on the desk.|请把书放在桌上。|lay 放置，后接宾语，过去式 laid。lie 躺，过去式 lay。
+learn|study|I want to ___ to swim.|我想学会游泳。|learn how to 强调学会技能，study 常指系统学习或研究。
+lose|loose|Be careful not to ___ your ticket.|当心别把票弄丢了。|lose 是动词，表示丢失。loose 是形容词，表示宽松的。
+managed|tried|We did more than try. We actually ___ to win.|我们不只尝试了，最终还赢了。|manage to do 强调成功做到，try to do 只说明尝试。
+much|many|How ___ information did you find?|你找到了多少信息？|much 修饰不可数名词，many 修饰可数名词复数。
+may be|maybe|The keys ___ in your coat.|钥匙可能在你的外套里。|may be 作谓语，maybe 是副词，常位于句首。
+personal|personnel|Do not share your ___ password.|请勿泄露个人密码。|personal 表示个人的，personnel 指人员或人事部门。
+quiet|quite|Please keep ___ in the library.|请在图书馆保持安静。|quiet 是形容词，表示安静的。quite 是副词，表示相当。
+rise|raise|The sun will ___ at six.|太阳六点升起。|rise 表示自行上升，过去式 rose。raise 表示举起或提高，后接宾语。
+remind|remember|Please ___ me to call Grandma.|请提醒我给奶奶打电话。|remind sb to do 是提醒别人做，remember to do 是自己记得做。
+respectful|respectable|We should be ___ to our guests.|我们应该尊重客人。|respectful 表示恭敬的，respectable 表示值得尊敬的。
+tell|say|Can you ___ me a story?|能给我讲个故事吗？|tell sb sth 可直接接人，say sth to sb 要用 to。
+since|for|I have lived here ___ 2020.|我自2020年以来一直住在这里。|since 接时间起点，for 接时间段。
+take|spend|How long does it ___ to get there?|到那里要花多长时间？|it takes time to do 是固定结构，spend 常用人作主语。
+than|then|Today is warmer ___ yesterday.|今天比昨天暖和。|than 引出比较对象，then 表示然后或那时。
+their|there|The children put away ___ toys.|孩子们收好了自己的玩具。|their 表示他们的，there 表示那里或用于 there be。
+through|across|We walked ___ a long tunnel.|我们走过了一条长隧道。|through 表示从内部穿过，across 常表示横过表面。
+whether|weather|I wonder ___ he will come.|我想知道他是否会来。|whether 引出是否，weather 表示天气。
+worth|worthy|This book is ___ reading twice.|这本书值得读两遍。|worth 后接动名词，worthy 常接 of being done 或 to be done。
