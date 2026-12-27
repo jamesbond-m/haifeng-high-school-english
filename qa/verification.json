@@ -1,0 +1,27 @@
+{
+  "checked": 3099,
+  "counts": {
+    "基础": 1600,
+    "examples": 5903,
+    "img": 2804,
+    "thumb": 2804,
+    "audio_uk": 2804,
+    "audio_us": 2804,
+    "audio_ex": 2804,
+    "audio_ex2": 846,
+    "symbols": 295,
+    "local_voice": 885,
+    "选必": 997,
+    "forms_or_family": 2164,
+    "必修": 502,
+    "pairCards": 102,
+    "question_reading": 103,
+    "question_pair": 57,
+    "question_form": 114,
+    "formation_in_context": 40,
+    "question_phrase": 2935
+  },
+  "questions": 3209,
+  "issues": [],
+  "sourceSHA256": "e50dc28641f3b60451d526cbc210a6b68d8e73fd3ef9a7c3ec1e7cb0cb760447"
+}
