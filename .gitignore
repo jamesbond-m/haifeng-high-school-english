@@ -1,0 +1,8 @@
+node_modules/
+dist/
+local-voice/
+*.tsbuildinfo
+.playwright-cli/
+.DS_Store
+__pycache__/
+交付/
