@@ -141,7 +141,7 @@ function Shell() {
     <div className={`app ${focus ? "is-focus" : ""}`}>
       {!focus && (
         <header className="topbar">
-          <a className="topbar-logo" href="#/" aria-label="海枫高中英语 首页">
+          <a className="topbar-logo" href="#/" aria-label="极简主义学习空间 首页">
             <Logo />
           </a>
           <nav className="topnav" aria-label="主导航">

@@ -28,7 +28,7 @@ export function Onboarding() {
               src={import.meta.env.BASE_URL + "brand/maple-school-logo.png"}
               alt=""
             />
-            海枫高中英语
+            极简主义学习空间
           </div>
           <div className="hs-caption">
             <span>WORD ATLAS　 /　 2025</span>

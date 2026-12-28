@@ -4,7 +4,7 @@ export function Mark({ size = 28 }: { size?: number }) {
       src={`${import.meta.env.BASE_URL}brand/maple-school-logo.png`}
       width={size}
       height={size}
-      alt="枫叶世界学校课程"
+      alt="极简主义学习空间"
       className="mark"
       style={{ objectFit: "contain" }}
     />
@@ -16,7 +16,7 @@ export function Logo(_props: { compact?: boolean }) {
     <span className="logo">
       <Mark />
       <span className="logo-text">
-        <b>海枫高中英语</b>
+        <b>极简主义学习空间</b>
       </span>
     </span>
   );

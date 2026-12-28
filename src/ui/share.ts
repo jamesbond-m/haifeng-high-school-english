@@ -106,7 +106,7 @@ export async function renderWordCard(atlas: Atlas, e: Entry) {
   ctx.fillRect(pad, H - 120, art, 2);
   ctx.fillStyle = "#1E2640";
   ctx.font = `600 34px ${SERIF}`;
-  ctx.fillText("海枫高中英语", pad, H - 62);
+  ctx.fillText("极简主义学习空间", pad, H - 62);
   ctx.font = `400 26px ${SANS}`;
   ctx.fillStyle = "#7A7C88";
   const tag = "课标词汇 · 高考强化";

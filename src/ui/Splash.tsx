@@ -74,11 +74,11 @@ function targets(w: number, h: number, count: number) {
   g.font = `700 ${zh}px "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", serif`;
   g.textAlign = "center";
   g.textBaseline = "middle";
-  g.fillText("海枫高中英语", cx, cy + R + zh * 0.78);
+  g.fillText("极简主义学习空间", cx, cy + R + zh * 0.78);
   const en = Math.max(18, zh * 0.24);
   g.font = `700 ${en}px "Fraunces Variable", Georgia, serif`;
   g.letterSpacing = `${en * 0.34}px`;
-  g.fillText("WORD ATLAS", cx, cy + R + zh * 1.52);
+  g.fillText("MINIMALIST LEARNING", cx, cy + R + zh * 1.52);
   const data = g.getImageData(0, 0, w, h).data;
   // Take every lit pixel, then a random subset: no visible sampling grid.
   const all: [number, number][] = [];
@@ -237,19 +237,19 @@ export function Splash({ onDone }: { onDone: () => void }) {
   }); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <div className={`splash is-${phase} ${reduce ? "is-reduced" : ""}`} onClick={() => open()} role="dialog" aria-label="欢迎学习高中英语，点击进入">
+    <div className={`splash is-${phase} ${reduce ? "is-reduced" : ""}`} onClick={() => open()} role="dialog" aria-label="欢迎进入极简主义学习空间，点击进入">
       <div className="door door-l" />
       <div className="door door-r" />
       <div className="splash-light" />
       <canvas ref={canvas} className="splash-canvas" aria-hidden="true" />
       {reduce && (
         <div className="splash-static">
-          <b>海枫高中英语</b>
-          <small>WORD ATLAS</small>
+          <b>极简主义学习空间</b>
+          <small>MINIMALIST LEARNING</small>
         </div>
       )}
       <div className="splash-copy">
-        <p className="splash-tag">欢迎学习高中英语</p>
+        <p className="splash-tag">欢迎进入学习空间</p>
         <p className="splash-hint">
           <span className="splash-key" />
           点击开启 · 按任意键
