@@ -1,0 +1,14 @@
+.git/
+.vercel/
+dist/
+web-output/
+local-voice/
+node_modules/
+source/
+qa/
+docs/
+output/
+交付/
+.playwright-cli/
+*.tsbuildinfo
+.env*

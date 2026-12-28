@@ -55,3 +55,11 @@ python3 tools/serve.py --open
 本机的语音缓存仅供个人使用。在装有 Daniel 和 Samantha 英语语音的 Mac 上，可选用 `python3 tools/voice.py` 补全本机音频，以 `python3 tools/voice.py --check` 复核。静态包与源码包均不分发这些缓存。完整测试、打包步骤及能力边界见 [核验报告](qa/验收报告.md)。
 
 代码及内容沿用原项目相应署名和许可，详见 [代码许可](LICENSE)、[原内容许可](CONTENT_LICENSE.md)、[改编说明](public/NOTICE.txt) 及 [字体许可](public/FONT-LICENSE.txt)。源码包内含用户提供的原始 PDF，适合自行保留和维护。对外托管时请使用静态部署包并保留相应署名。
+
+## 六、Vercel 私有访问设置
+
+本机学习仍使用上面的启动脚本。云端版本使用 Vercel 的登录保护。连接此仓库时请选择 Vite，沿用仓库中的 `vercel.json`，并在 Vercel 项目设置的 Deployment Protection 中核实 Vercel Authentication 和 Standard Protection 已开启。保留默认的系统环境变量。请勿将未加保护的生产域名作为学习入口。
+
+只有 `study` 分支的 Preview 构建会生成应用。其他分支、Production 或环境信息缺失时，输出目录只含空白的 404 页面。预览构建关闭了本机版的离线缓存，避免登录过期后仍直接从缓存打开词卡。请固定使用同一个受保护的分支网址，切换设备或网址前先导出备份。
+
+`deploy` 分支保留独立静态包，适合在自己的受控环境中运行。请勿将它设置为公开网站的发布分支。学习数据按浏览器和网址独立存放，Vercel 登录只控制访问权限，不会同步不同设备的进度。

@@ -12,7 +12,12 @@ createRoot(document.getElementById("root")!).render(
   </StrictMode>,
 );
 
-if (import.meta.env.PROD && "serviceWorker" in navigator) {
+// Hosted study data must pass the login check on every visit.
+if (
+  import.meta.env.PROD &&
+  import.meta.env.VITE_PRIVATE_STUDY !== "1" &&
+  "serviceWorker" in navigator
+) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => null);
   });

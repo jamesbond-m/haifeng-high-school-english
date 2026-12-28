@@ -6,3 +6,6 @@ local-voice/
 .DS_Store
 __pycache__/
 交付/
+.vercel/
+web-output/
+.env*
