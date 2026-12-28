@@ -30,7 +30,6 @@ import { Me } from "./pages/Me";
 import { Onboarding } from "./pages/Onboarding";
 import { Practice } from "./pages/Practice";
 import { Diagnostic } from "./pages/Diagnostic";
-import { ClipboardCheck } from "lucide-react";
 import { Today } from "./pages/Today";
 import { cue } from "./lib/sound";
 import { store, useStore } from "./store/store";
@@ -46,7 +45,7 @@ const NAV: { page: Route["page"]; label: string; icon: typeof Compass }[] = [
   { page: "atlas", label: "图鉴", icon: BookOpen },
   { page: "exam", label: "高考", icon: GraduationCap },
   { page: "practice", label: "练习", icon: Keyboard },
-  { page: "diagnostic", label: "摸底", icon: ClipboardCheck },
+  // 摸底不进主导航（入口只在「今日」页的按钮），避免底部栏挤成两行。
   { page: "me", label: "我的", icon: User },
 ];
 
