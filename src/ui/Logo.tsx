@@ -1,7 +1,7 @@
 export function Mark({ size = 28 }: { size?: number }) {
   return (
     <img
-      src={`${import.meta.env.BASE_URL}brand/maple-school-logo.png`}
+      src={`${import.meta.env.BASE_URL}brand/mobius-logo.png`}
       width={size}
       height={size}
       alt="极简主义学习空间"

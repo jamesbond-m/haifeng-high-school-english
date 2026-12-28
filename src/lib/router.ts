@@ -7,6 +7,7 @@ export type Route =
   | { page: "learn" }
   | { page: "exam" }
   | { page: "practice" }
+  | { page: "diagnostic" }
   | { page: "me" }
   | { page: "about" };
 
@@ -33,6 +34,7 @@ function parse(hash: string): Location {
   else if (seg[0] === "learn") route = { page: "learn" };
   else if (seg[0] === "exam") route = { page: "exam" };
   else if (seg[0] === "practice") route = { page: "practice" };
+  else if (seg[0] === "diagnostic") route = { page: "diagnostic" };
   else if (seg[0] === "me") route = { page: "me" };
   else if (seg[0] === "about") route = { page: "about" };
   else if (seg[0] === "w" && seg[1])

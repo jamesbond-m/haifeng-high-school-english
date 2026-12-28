@@ -842,3 +842,28 @@
     font-size: 12px;
   }
 }
+
+/* ---- 全词摸底 ---- */
+.diag-intro { display: grid; gap: 14px; align-content: start; }
+.diag-stats { margin: 0; }
+.diag-done-title { font-family: var(--serif); font-size: clamp(24px, 4vw, 34px); margin: 0; }
+.diag-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.diag-run { display: grid; gap: 14px; }
+.diag-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.diag-meter { height: 8px; border-radius: 99px; background: var(--paper-3); overflow: hidden; }
+.diag-meter i { display: block; height: 100%; background: var(--sage); border-radius: 99px; transition: width .4s var(--ease); }
+.diag-card { display: grid; gap: 12px; justify-items: center; text-align: center; padding: clamp(22px, 4vw, 40px); }
+.diag-word { font-family: var(--serif); font-size: clamp(38px, 8vw, 64px); line-height: 1.05; margin: 0; }
+.diag-ipa { color: var(--ink-3); font-size: 17px; margin: 0; }
+.diag-illo { width: min(320px, 80vw); }
+.diag-illo .illo { border-radius: var(--r); overflow: hidden; }
+.diag-peek { min-height: 48px; }
+.diag-reveal { display: grid; gap: 8px; justify-items: center; }
+.diag-zh { font-size: clamp(20px, 4vw, 26px); font-weight: 650; margin: 0; }
+.diag-ex { margin: 0; font-size: 15px; }
+.diag-verdict { display: flex; gap: 12px; width: 100%; max-width: 520px; }
+.diag-verdict .btn { flex: 1; min-height: 56px; font-size: 17px; }
+.diag-btn-no { background: var(--card-2); border: 1px solid var(--line-strong); color: var(--ink-2); }
+.diag-btn-no:hover { border-color: var(--terra); color: var(--terra-ink); }
+.diag-hint { margin: 0; font-size: 13px; max-width: 560px; }
+.diag-count { text-align: center; margin: 0; }

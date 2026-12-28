@@ -36,10 +36,22 @@ export interface TypingRound {
   accuracy: number;
 }
 
+export interface DiagnosticState {
+  cursor: number;
+  known: number;
+  unknown: number;
+  unknownIds: Record<string, 1>;
+  /** known+unknown value at which the current batch of 50 began. */
+  batchStart: number;
+  startedAt: number;
+  updatedAt: number;
+}
+
 export interface Progress {
   version: 2;
   datasetId: string;
   cards: Record<string, CardState>;
+  diagnostic: DiagnosticState | null;
   bookmarks: string[];
   days: Record<string, DayStat>;
   typing: TypingRound[];
@@ -88,6 +100,7 @@ export const emptyProgress = (datasetId: string): Progress => ({
   version: 2,
   datasetId,
   cards: {},
+  diagnostic: null,
   bookmarks: [],
   days: {},
   typing: [],
@@ -201,6 +214,33 @@ export function sanitizeProgress(v: unknown, datasetId: string): Progress {
   ) {
     out.examCount = v.examCount;
     out.examRight = v.examRight;
+  }
+  const dg = v.diagnostic;
+  if (
+    isObj(dg) &&
+    num(dg.cursor, 0) &&
+    num(dg.known, 0) &&
+    num(dg.unknown, 0) &&
+    num(dg.startedAt, 0) &&
+    num(dg.updatedAt, 0)
+  ) {
+    const unknownIds: Record<string, 1> = {};
+    if (isObj(dg.unknownIds))
+      for (const k of Object.keys(dg.unknownIds).slice(0, 20000))
+        unknownIds[k] = 1;
+    out.diagnostic = {
+      cursor: dg.cursor as number,
+      known: dg.known as number,
+      unknown: dg.unknown as number,
+      unknownIds,
+      // Older backups have no batchStart: fall back to the start of the
+      // batch the learner was in when the backup was made.
+      batchStart: num(dg.batchStart, 0)
+        ? (dg.batchStart as number)
+        : Math.floor(((dg.known as number) + (dg.unknown as number)) / 50) * 50,
+      startedAt: dg.startedAt as number,
+      updatedAt: dg.updatedAt as number,
+    };
   }
   const s = v.session;
   if (

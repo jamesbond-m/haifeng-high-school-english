@@ -29,6 +29,8 @@ import { Learn } from "./pages/Learn";
 import { Me } from "./pages/Me";
 import { Onboarding } from "./pages/Onboarding";
 import { Practice } from "./pages/Practice";
+import { Diagnostic } from "./pages/Diagnostic";
+import { ClipboardCheck } from "lucide-react";
 import { Today } from "./pages/Today";
 import { cue } from "./lib/sound";
 import { store, useStore } from "./store/store";
@@ -44,6 +46,7 @@ const NAV: { page: Route["page"]; label: string; icon: typeof Compass }[] = [
   { page: "atlas", label: "图鉴", icon: BookOpen },
   { page: "exam", label: "高考", icon: GraduationCap },
   { page: "practice", label: "练习", icon: Keyboard },
+  { page: "diagnostic", label: "摸底", icon: ClipboardCheck },
   { page: "me", label: "我的", icon: User },
 ];
 
@@ -184,6 +187,7 @@ function Shell() {
         {route.page === "learn" && <Learn />}
         {route.page === "exam" && <Exam />}
         {route.page === "practice" && <Practice />}
+        {route.page === "diagnostic" && <Diagnostic />}
         {route.page === "me" && <Me />}
         {route.page === "about" && <About />}
       </main>

@@ -231,6 +231,12 @@ export function Today() {
             >
               高考专项 <ArrowRight size={16} />
             </button>
+            <button
+              className="btn btn-glass"
+              onClick={() => go({ page: "diagnostic" })}
+            >
+              全词摸底 <ArrowRight size={16} />
+            </button>
           </div>
         </div>
       </section>

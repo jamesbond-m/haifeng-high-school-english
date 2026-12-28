@@ -25,7 +25,7 @@ export function Onboarding() {
           />
           <div className="hs-imprint">
             <img
-              src={import.meta.env.BASE_URL + "brand/maple-school-logo.png"}
+              src={import.meta.env.BASE_URL + "brand/mobius-logo.png"}
               alt=""
             />
             极简主义学习空间
